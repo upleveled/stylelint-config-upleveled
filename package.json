@@ -30,16 +30,16 @@
   },
   "dependencies": {
     "postcss-styled-syntax": "0.7.4",
-    "stylelint-config-css-modules": "4.6.0",
+    "stylelint-config-css-modules": "4.7.0",
     "stylelint-config-recommended": "18.0.0",
     "stylelint-config-recommended-scss": "17.0.1"
   },
   "devDependencies": {
-    "@types/node": "26.6.11",
-    "eslint": "10.16.0",
+    "@types/node": "26.6.12",
+    "eslint": "10.17.0",
     "eslint-config-upleveled": "11.0.3",
     "execa": "9.6.1",
-    "prettier": "3.10.2",
+    "prettier": "3.10.3",
     "typescript": "6.0.3",
     "vitest": "4.1.11"
   },
